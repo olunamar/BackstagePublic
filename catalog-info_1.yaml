@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mi-servicio-backend            # ID único de tu componente (sin espacios)
+  description: API interna para gestionar usuarios de la app
+  tags:
+    - microservicio
+    - nodejs
+spec:
+  type: service                        # Tipo de elemento (service, website, library, etc.)
+  lifecycle: experimental              # Estado actual (experimental, production, deprecated)
+  owner: user:development/guest            # Quién se hace cargo de este componente
