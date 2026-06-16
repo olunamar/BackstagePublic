@@ -9,4 +9,4 @@ metadata:
 spec:
   type: service                        # Tipo de elemento (service, website, library, etc.)
   lifecycle: experimental              # Estado actual (experimental, production, deprecated)
-  owner: user:default/guest            # Quién se hace cargo de este componente
+  owner: user:development/guest            # Quién se hace cargo de este componente
